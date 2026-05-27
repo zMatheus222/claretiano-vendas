@@ -1,60 +1,63 @@
-1. Objetivo
+Exercício de Linguagem C
+Escolher 2 opções da lista abaixo e criar 2 programas em Linguagem C.
+Cada programa deve ter:
 
-Criar um programa simples em linguagem C para cadastrar produtos, listar produtos e realizar uma venda com baixa no estoque.
-O projeto deve ser pequeno, direto e feito apenas com os conteudos ja estudados em aula.
+1. struct
+2. if/else
+3. while
+4. for
+5. switch
+6. Funções
+7. Menu de opções
+8. Cadastro de dados
+9. Listagem dos dados cadastrados
+10. Algum cálculo ou validação
 
-2. Situacao do projeto
-Uma pequena loja precisa controlar alguns produtos e registrar vendas simples.
-As informacoes ficarao apenas em vetores durante a execucao do programa.
+Escolha 1 opções para fazer e crie uma segunda estrutura de desenvolvimento
 
-3. Conteudos obrigatorios
-• if / else
-• switch
-• for
-• while ou do while
-• funcoes
-• vetores
-• struct
+1. Controle de Vendas
+   Criar um programa para registrar vendas.
+   Pode ser pedido:
+1. Nome do produto vendido
+1. Quantidade vendida
+1. Valor unitário
+1. Total da venda
+1. Desconto, se houver
+1. Listagem das vendas cadastradas
+1. Total geral vendido  
+   Regra:
+   Total da venda = quantidade \* valor unitário
+   Opcional:
+   Se o total for maior que 100, aplicar 10% de desconto
 
-4. Menu do programa
-O programa deve apresentar um menu com quatro opcoes:
-===== MENU =====
-1 - Cadastrar produto
-2 - Listar produtos
-3 - Vender produto
-4 - Listar Vendas
-5 - Sair
+1. Cadastro de Funcionários
+   Criar um programa para cadastrar funcionários.
+   Pode ser pedido:
+1. Nome do funcionário
+1. Salário base
+1. Quantidade de horas extras
+1. Valor das horas extras
+1. Salário final
+1. Classificação do salário
+1. Listagem dos funcionários cadastrados  
+   Regra:
+   Cada hora extra vale R$ 20,00
+   Salário final = salário base + horas extras \* 20
+   Classificação:
+   Até R$ 2.000,00: salário baixo
+   De R$ 2.000,01 até R$ 4.000,00: salário médio
+   Acima de R$ 4.000,00: salário alto
 
-O menu deve continuar aparecendo ate o usuario escolher a opcao 5 - Sair.
-
-5. Dados do produto
-Cada produto cadastrado deve ter os seguintes dados:
-• Codigo do produto
-• Nome do produto
-• Valor unitario
-• Quantidade em estoque
-
-Struct sugerida
-struct Produto {
-int codigo;
-char nome[50];
-float valorUnitario;
-int estoque;
-};
-
-6. Regras do cadastro
-Na opcao de cadastro, deve pedir os dados do produto e guardar no vetor.
-• Nao permitir valor unitario menor ou igual a zero.
-• Nao permitir estoque negativo.
-
-7. Venda de produto
-Na opcao de venda, o usuario deve informar o codigo do produto e a quantidade vendida.
-O programa deve calcular o valor total da venda:
-Valor total = quantidade vendida x valor unitario
-Regras da venda
-• Verificar se existe produto cadastrado.
-• Verificar se a quantidade vendida e maior que zero.
-• Verificar se o estoque nao fica negativo
-• Depois da venda, diminuir a quantidade vendida do estoque.
-
-O envio de mensagens se encerra em 06/05/2026
+1. Controle de Biblioteca
+   Criar um programa para cadastrar livros.
+   Pode ser pedido:
+1. Título do livro
+1. Autor do livro
+1. Ano de publicação
+1. Quantidade disponível
+1. Verificar se o livro está disponível
+1. Listar livros cadastrados
+1. Buscar livros publicados após determinado ano  
+   Regra:
+   Quantidade maior que 0: disponível
+   Quantidade igual a 0: indisponível
