@@ -1,1 +1,1 @@
-g++ main.cpp -o main.exe ; ./main.exe
+gcc main.c cadastros.c -o main.exe ; ./main.exe
